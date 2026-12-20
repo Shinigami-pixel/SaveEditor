@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Save Editor</string>
+    <string name="grant_access">Grant Shizuku access</string>
+    <string name="up">Up</string>
+    <string name="filter_hint">Filter (e.g. game package name)</string>
+    <string name="empty_folder">Empty, or no access to this folder</string>
+    <string name="find">Find</string>
+    <string name="replace_all">Replace all</string>
+    <string name="save">Save</string>
+    <string name="restore">Restore</string>
+</resources>
